@@ -280,9 +280,9 @@ Ensure that your runtimes on the lambda server are recorded below.
 
 |                        | elapsed time (sequential) | elapsed time (parallel)   |
 | -----------------------| ------------------------- | ------------------------- |
-| `pg_normalized`        |                           |                           | 
-| `pg_normalized_batch`  |                           |                           | 
-| `pg_denormalized`      |                           |                           | 
+| pg_normalized | 19m36.056s | 1m40.420s |
+| pg_normalized_batch | 1m43.687s | 0m15.939s |
+| pg_denormalized | 0m14.446s | 0m2.697s |
 
 Then upload a link to your forked github repo on sakai.
 
